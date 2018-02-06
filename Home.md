@@ -10,7 +10,7 @@ GitHub를 이용한 협업 연습 저장소의 위키입니다!
   - 1단계 하위 아이템  
     * 2단계 하위 아이템  
 
-#문서 링크  
-[Test1](https://git-scm.com/)  
-[테스트 링크]
-[미생성된 문서](https://github.com/johojae/study)  
+#문서 링크    
+[Test1](https://git-scm.com/)    
+[테스트 링크]  
+[미생성된 문서](https://github.com/johojae/study)    
